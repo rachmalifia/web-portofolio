@@ -1,0 +1,14 @@
+/* Hero Section Style */
+.hero-section {
+  padding: 5rem 1rem;
+  background-color: #34495e;
+  color: white;
+}
+
+footer {
+  background-color: #212529;
+}
+
+section {
+  padding-top: 5rem;
+}
